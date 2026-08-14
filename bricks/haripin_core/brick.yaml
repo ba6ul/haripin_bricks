@@ -1,0 +1,11 @@
+name: haripin_core
+description: App-wide foundations - colors, sizes, text strings, validators, helpers, api config. No UI components, no auth logic.
+repository: https://github.com/ba6ul/haripin_bricks
+
+version: 0.1.0
+
+environment:
+  mason: ^0.1.2
+
+# No vars yet - straight copy of a proven, working foundation. Add
+# prompted variables once the plain-copy mechanism is validated.
