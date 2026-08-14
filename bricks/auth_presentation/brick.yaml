@@ -1,0 +1,12 @@
+name: auth_presentation
+description: Scaffolds the auth presentation layer (screens/widgets/router) that pairs with the flutter_auth_kit package. Generated files are yours to restyle immediately.
+repository: https://github.com/ba6ul/haripin_bricks
+
+version: 0.1.0
+
+environment:
+  mason: ^0.1.2
+
+# No vars for this first version - it's a straight copy of a proven,
+# working presentation layer. Add prompted variables (feature toggles,
+# etc.) once the plain-copy mechanism itself is validated.
